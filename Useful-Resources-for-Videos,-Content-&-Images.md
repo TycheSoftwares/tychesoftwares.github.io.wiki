@@ -2,3 +2,4 @@
 2. https://lumen5.com/ - Automatically generate videos for your posts or any content.
 3. https://www.postermywall.com - To generate nice graphics or small videos (GIF types). We generated our Halloween template from this.
 4. https://www.canva.com/ - To design logos, Social graphics, Facebook covers, posters, etc.
+5. https://gratisography.com/ - For free high-resolution images.
