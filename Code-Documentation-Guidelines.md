@@ -124,3 +124,11 @@ $( 'body' ).trigger( 'bkap_update_addon_prices', [ bkap_process_params.bkap_cart
 ```
 
 Refer the following files as an example: [booking-process-functions.js](https://github.com/TycheSoftwares/woocommerce-booking-1.7/blob/master/woocommerce-booking/js/booking-process-functions.js) & [bkap-edit-booking.js](https://github.com/TycheSoftwares/woocommerce-booking-1.7/blob/master/woocommerce-booking/js/bkap-edit-booking.js)
+
+### Installation Guide
+The following document generators need to be installed
+
+* PHP -> ApiGen
+* JavaScript -> JSDocs
+
+Setup information can be found here: [Steps for creating documentation](https://docs.google.com/document/d/1ix9barXvqfVZi8Gk7f39F0tHl7NdxYZ3jHTFsgR_HRE/edit#heading=h.vsabqw9t88o)
