@@ -27,6 +27,8 @@ An example of the above structure is as follows:
  * @category    Classes
  */
 ```
+Examples of Package Names: `BKAP`, `BKAP/Vendors`, `ORDDD/GCAL`, `ORDDD/Custom-Settings`
+
 #### Class Documentation
 Classes shall be documented as follows:
 ```/**
@@ -60,6 +62,8 @@ Example is as follows:
 Here one more additional parameter is added `@global`. This shall be used when you are having a Global Parameter in the function
 
 Refer the following file as an example: [class-bkap-edit-bookings.php](https://github.com/TycheSoftwares/woocommerce-booking-1.7/blob/master/woocommerce-booking/class-bkap-edit-bookings.php)
+
+Also if there are any places that needs some changes such as redundant code present then tag those areas with `@todo` 
 
 # JS Documentation
 
