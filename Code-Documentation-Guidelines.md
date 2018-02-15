@@ -55,7 +55,7 @@ Example is as follows:
  * @param WC_Product $cart_product Product Object
  * @param string $bkap_cart_item_key Cart Item key or Order Item key for unique ID of modal
  * @param int|string $variation_id Variation ID
- * @global mixed $wpdb
+ * @globals mixed $wpdb
  * @since 4.1.0
  */
 ```
