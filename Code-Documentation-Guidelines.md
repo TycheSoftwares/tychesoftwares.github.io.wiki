@@ -42,6 +42,7 @@ Functions shall be documented as follows:
 ```/**
  * <<Function Description>>
  * 
+ * @hook <<Name of the hook to which the function is attached>>
  * @param  <<Type>> <<Variable Name>> <<Variable Description>>
  * @return <<Type>> <<Variable Description>>
  * @since  <<Version Number>>
@@ -51,6 +52,8 @@ Example is as follows:
 ```/**
  * Load modal template for booking box
  * 
+ * @hook woocommerce_cart_item_name
+ *
  * @param array $booking_details Booking Details array
  * @param WC_Product $cart_product Product Object
  * @param string $bkap_cart_item_key Cart Item key or Order Item key for unique ID of modal
@@ -60,6 +63,8 @@ Example is as follows:
  */
 ```
 Here one more additional parameter is added `@global`. This shall be used when you are having a Global Parameter in the function
+
+Also `@hook` shall be specified for functions which have been attached to any hooks
 
 Refer the following file as an example: [class-bkap-edit-bookings.php](https://github.com/TycheSoftwares/woocommerce-booking-1.7/blob/master/woocommerce-booking/class-bkap-edit-bookings.php)
 
