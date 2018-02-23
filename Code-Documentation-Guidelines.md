@@ -62,7 +62,7 @@ Example is as follows:
  * @since 4.1.0
  */
 ```
-Here one more additional parameter is added `@global`. This shall be used when you are having a Global Parameter in the function
+Here one more additional parameter is added `@globals`. This shall be used when you are having a Global Parameter in the function
 
 Also `@hook` shall be specified for functions which have been attached to any hooks
 
@@ -71,6 +71,8 @@ Refer the following file as an example: [class-bkap-edit-bookings.php](https://g
 Also if there are any places that needs some changes such as redundant code present then tag those areas with `@todo` 
 
 # JS Documentation
+
+**Note: If your JS files do not have a namespace and has a single function used globally then use @function to describe the use of the function**
 
 #### Namespace/Class Level Documentation
 Each Namespace/Class shall have the following structure in the beginning:
