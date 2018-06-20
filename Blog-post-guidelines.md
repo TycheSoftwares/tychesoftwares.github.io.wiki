@@ -23,7 +23,7 @@ Guidelines that need to be followed when creating a new post:
 21. The focus keyword should be present in the meta description.
 22. Check and make the SEO to green before publishing it on the site.
 23. After the above steps, publish on all the social media properly with the appropriate screenshot using Buffer.
-24. Upload a featured image for every blog post. You can refer to www.pexels.com & search for a relevant image. All images here are free.
+24. Upload a featured image for every blog post. You can refer to www.pexels.com & search for a relevant image. All images here are free. The dimensions of the featured image should not be more then 800 x 600.
 25. We don't want to publish anything under 2,000 words. 3,000 words is preferred.
 26. No fluff. If the sentence or point isn't absolutely vital, don't include it.
 27. You're not convincing them to do something, you're showing them how to do something (tool agnostic).
