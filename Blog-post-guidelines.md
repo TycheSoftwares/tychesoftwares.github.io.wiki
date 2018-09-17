@@ -29,3 +29,4 @@ Guidelines that need to be followed when creating a new post:
 27. You're not convincing them to do something, you're showing them how to do something (tool agnostic).
 28. Everything you say is backed up with academic or scientific research from the last 4 years.
 29. Original data, original data, original data. Examples, examples, examples.
+30. It's **WordPress** & not Wordpress or wordpress or word press. It's **WooCommerce** & not woocommerce.
