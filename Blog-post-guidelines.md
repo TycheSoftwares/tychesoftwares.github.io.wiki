@@ -30,3 +30,4 @@ Guidelines that need to be followed when creating a new post:
 28. Everything you say is backed up with academic or scientific research from the last 4 years.
 29. Original data, original data, original data. Examples, examples, examples.
 30. It's **WordPress** & not Wordpress or wordpress or word press. It's **WooCommerce** & not woocommerce.
+31. All links, including those on our own website, must open in a new window.
