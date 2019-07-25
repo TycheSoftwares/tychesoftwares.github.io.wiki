@@ -11,4 +11,4 @@ For example here is the below structure for all the lite plugins and keep the sh
 * The copy must be a git checked out one
 * Commit the changes on github before deploying, else the changes wont be committed to SVN
 * Run the script by typing `bash deploy.sh` in command line
-* Please fill in the details appropriately and continue
+* It will prompt you to enter a few parameters, please fill in the details appropriately and continue.
